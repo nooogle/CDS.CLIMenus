@@ -67,7 +67,7 @@ menu.Run();
 ## Build Instructions
 
 Version is derived automatically from git tags via [MinVer](https://github.com/adamralph/minver).
-Tags must use an uppercase `V` prefix (e.g. `V1.2.0`); pushing one triggers the
+Tags must use a lowercase `v` prefix (e.g. `v1.2.0`); pushing one triggers the
 release workflow to build, pack, and publish to NuGet.
 
 
